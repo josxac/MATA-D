@@ -22,7 +22,7 @@ Website: https://datacat.liverpool.ac.uk/1018/
 Article: Moura, R., Beer, M., Patelli, E., Lewis, J., and Knoll, F. (2016) Learning from major accidents to improve system design. Safety Science, 84, 37–45. doi: 10.1016/j.ssci.2015.11.022
 
 ## Authors and acknowledgment
-The contributors of this project are Joselyn Xa-Chin, Nidhi Pandruvada, and Neal Cusumano
+The contributors of this project are Joselyn Xa-Chin, Nidhi Pandruvada, and Neal Cusumano.
 Acknowledgements to Professor Logan Stapleton for her instructional support.
 
 ## Project status
